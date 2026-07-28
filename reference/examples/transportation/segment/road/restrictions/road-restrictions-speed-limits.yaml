@@ -10,6 +10,12 @@ properties:
   subtype: road
   class: tertiary
   version: 3
+  road_flags:
+    - values: [dynamic_speed]
+      when: {heading: forward}
+    - values: [dynamic_speed]
+      between: [0.25, 0.5]
+      when: {heading: forward}
   speed_limits:
     - type: maximum
       speed: {value: 20, unit: 'km/h'}

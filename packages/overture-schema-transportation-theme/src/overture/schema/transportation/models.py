@@ -254,9 +254,17 @@ class ProhibitedTransitionRule(BaseModel):
 
 
 @no_extra_fields
-@scoped(Scope.GEOMETRIC_RANGE)
+@scoped(
+    Scope.GEOMETRIC_RANGE,
+    Scope.HEADING,
+    Scope.PURPOSE_OF_USE,
+    Scope.RECOGNIZED_STATUS,
+    Scope.TEMPORAL,
+    Scope.TRAVEL_MODE,
+    Scope.VEHICLE,
+)
 class RoadFlagRule(BaseModel):
-    """Road-specific flag rule with geometric scoping only."""
+    """Road-specific flag rule."""
 
     # Required
 

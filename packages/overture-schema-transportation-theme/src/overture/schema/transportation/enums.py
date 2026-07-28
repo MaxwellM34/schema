@@ -171,7 +171,7 @@ class SpeedLimitType(str, DocumentedEnum):
 
     ADVISORY = (
         "advisory",
-        "A recommended safe speed (e.g. before sharp curves or on ramps)"
+        "A recommended safe speed (e.g. before sharp curves or on ramps)",
     )
     MAXIMUM = "maximum"
     MINIMUM = "minimum"
